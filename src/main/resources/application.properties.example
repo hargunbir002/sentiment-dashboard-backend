@@ -14,8 +14,8 @@ spring.jpa.hibernate.ddl-auto=validate
 spring.jpa.show-sql=false
 
 # --- JWT ---
-# Use a long random string (at least 32 characters).
-app.jwt.secret=YOUR_SECRET
+# Base64 string (letters, digits, + / =), at least 44 characters.
+app.jwt.secret=YOUR_BASE64_SECRET
 app.jwt.expiry-ms=86400000
 
 # --- CSV upload limits ---
